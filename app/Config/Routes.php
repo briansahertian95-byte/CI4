@@ -7,6 +7,7 @@ $routes->get('/', 'Home::index');
 $routes->get('/login', 'Auth::login');
 $routes->post('/login/process', 'Auth::loginProcess');
 $routes->get('/logout', 'Auth::logout');
+$routes->get('/dashboard', 'Dashboard::index', ['filter' => 'auth']);
 
 // Grup Routes yang WAJIB Login terlebih dahulu
 $routes->group('', ['filter' => 'auth'], function($routes) {

@@ -45,7 +45,7 @@ class Auth extends BaseController
                 'nama'      => $user->nama_lengkap,
                 'logged_in' => true
             ]);
-            return redirect()->to('/penduduk');
+            return redirect()->to('/dashboard');
         }
 
         return redirect()->back()->with('fail', 'Username atau Password salah!');
